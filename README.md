@@ -1,6 +1,6 @@
 # Blunt
 
-Unfiltered, raw AI built from scratch. No fluff, no safety rails.
+Unfiltered, raw AI built from scratch. No fluff, no safety rails
 
 Blunt is a self-improving language model project. Instead of being trained once on a fixed dataset, Blunt is designed to **train itself automatically**, growing slowly over time by learning from real conversations with users.
 
